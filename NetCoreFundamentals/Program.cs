@@ -1,5 +1,5 @@
 ﻿using NetCoreFundamentals;
-
+using TextCopy;
 /*
 Console.WriteLine("Hello, World!");
 Class1Prueba.MensajePrueba();
@@ -61,7 +61,7 @@ Console.WriteLine("Cadena invertida: " + resultado);
 */
 
 Console.WriteLine("Dame una cadena de texto");
-string texto = Console.ReadLine();
+string texto = ClipboardService.GetText();
 string resultado = Class04ReverseString.ReverseStringBuilder(texto);
 Console.WriteLine("Cadena invertida: " + resultado);
 

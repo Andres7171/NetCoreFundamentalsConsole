@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
+
 namespace NetCoreFundamentals
 {
     internal class Class03ClasesNetCore
