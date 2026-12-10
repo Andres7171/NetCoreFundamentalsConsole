@@ -1,5 +1,6 @@
 ﻿using NetCoreFundamentals;
 using TextCopy;
+using LibreriasNetCore;
 /*
 Console.WriteLine("Hello, World!");
 Class1Prueba.MensajePrueba();
@@ -58,12 +59,31 @@ Console.WriteLine("Dame una cadena de texto");
 string texto = Console.ReadLine();
 string resultado = Class04ReverseString.ReverseString(texto);   
 Console.WriteLine("Cadena invertida: " + resultado);
-*/
+
 
 Console.WriteLine("Dame una cadena de texto");
 string texto = ClipboardService.GetText();
 string resultado = Class04ReverseString.ReverseStringBuilder(texto);
 Console.WriteLine("Cadena invertida: " + resultado);
 
+Class05Colecciones.GenerarColeccionNumeros();
+*/
+
+Persona persona = new Persona();
+persona.Nombre = "Juan";
+persona.Apellidos = "Perez";
+persona.Edad = 30;
+persona.Pais = Paises.Alemania;
+persona.Genero = (TipoGenero)88;
+
+Console.WriteLine("Nombre: " + persona.Nombre);
+Console.WriteLine("Apellidos: " + persona.Apellidos);
+Console.WriteLine("Edad: " + persona.Edad);
+Console.WriteLine("Pais: " + persona.Pais);
+Console.WriteLine("Genero: " + persona.Genero);
+
+Console.WriteLine("Nombre completo: " + persona.GetNombreCompleto());
+Console.WriteLine("Nombre completo (orden inverso): " + persona.GetNombeCompleto(true));
+Console.WriteLine("Nombre completo (en mayusculas): " + persona.GetNombreCompleto(1));      
 
 Console.WriteLine("Fin de programa");
