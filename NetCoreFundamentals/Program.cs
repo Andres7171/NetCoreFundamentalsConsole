@@ -1,5 +1,6 @@
 ﻿using NetCoreFundamentals;
 
+/*
 Console.WriteLine("Hello, World!");
 Class1Prueba.MensajePrueba();
 Console.WriteLine("Dame tu nombre");
@@ -46,5 +47,23 @@ int mesNacimiento = int.Parse(Console.ReadLine());
 Console.WriteLine("Dime el año que naciste");
 int anyoNacimiento = int.Parse(Console.ReadLine());
 Class02Prueba.GetDiaSemana(diaNacimiento, mesNacimiento, anyoNacimiento);
+
+
+Class03ClasesNetCore.ExecClaseDateTime();
+Class03ClasesNetCore.ExecClassChar();   
+Class03ClasesNetCore.ExecClassString(); 
+
+
+Console.WriteLine("Dame una cadena de texto");  
+string texto = Console.ReadLine();
+string resultado = Class04ReverseString.ReverseString(texto);   
+Console.WriteLine("Cadena invertida: " + resultado);
+*/
+
+Console.WriteLine("Dame una cadena de texto");
+string texto = Console.ReadLine();
+string resultado = Class04ReverseString.ReverseStringBuilder(texto);
+Console.WriteLine("Cadena invertida: " + resultado);
+
 
 Console.WriteLine("Fin de programa");
